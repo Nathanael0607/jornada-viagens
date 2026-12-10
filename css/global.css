@@ -55,6 +55,10 @@ section.hero {
   margin: 0;
 }
 
+section.bottom-hero {
+  width: 100%;
+}
+
 .section-tittle {
   width: 280px;
   margin: 88px auto 32px;
