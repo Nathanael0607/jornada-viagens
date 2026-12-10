@@ -32,8 +32,8 @@
   margin: 0; /* NESSE CASO NÃO PRECISAMOS DE MARGEM PARA CENTRALIZAR O TEXTO*/
   font-weight: var(--text-weight); /* PESO DA FONTE */
   font-size: 20px;
+  line-height: 1.5; /* ESPAÇAMENTO ENTRE AS LINHAS */
   text-align: center; /* CENTRALIZAR O TEXTO */
-  line-height: 32px; /* ESPAÇAMENTO ENTRE AS LINHAS */
 }
 
 @media screen and (min-width: 768px) {
